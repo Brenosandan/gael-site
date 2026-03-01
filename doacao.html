@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="icon" type="image/png" href="favicon3.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajude o Gael</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#1a237e,#4a148c);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+img{
+    width:350px;
+    max-width:90%;
+    border-radius:20px;
+    margin-top:20px;
+    box-shadow:0 0 30px rgba(0,0,0,0.6);
+}
+
+h1{
+    margin-top:10px;
+}
+
+p{
+    max-width:500px;
+    margin:15px auto;
+    line-height:1.5;
+}
+
+button{
+    margin-top:20px;
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+.ajudar{
+    background:#ff4081;
+    color:white;
+}
+
+.voltar{
+    background:white;
+    color:#111;
+}
+
+.mensagem{
+    margin-top:15px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<h1>🐶 Ajude o Gael</h1>
+
+<img src="gael-triste.png">
+
+<p>
+Gael é um vira-lata cheio de personalidade, mas o gael sente muuuitaaa fome.
+Qualquer ajuda já faz diferença e garante mais energia para ele continuar sendo
+o cão mais famoso (e levemente vagabundo) do Brasil.
+</p>
+
+<button class="ajudar" onclick="copiarPix()">💜 Ajudar Gael</button>
+
+<p class="mensagem"></p>
+
+<br>
+<a href="index.html">
+    <button class="voltar">Voltar</button>
+</a>
+
+<script>
+function copiarPix(){
+
+    const chavePix = "11990036237";
+
+    const inputTemp = document.createElement("input");
+    inputTemp.value = chavePix;
+    document.body.appendChild(inputTemp);
+
+    inputTemp.select();
+    document.execCommand("copy");
+
+    document.body.removeChild(inputTemp);
+
+    document.querySelector(".mensagem").innerText =
+    "🐾 Pix copiado! Gael já está escolhendo a próxima ração.";
+}
+</script>
+
+</body>
+</html>
